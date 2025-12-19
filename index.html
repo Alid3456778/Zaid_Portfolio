@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajesh Kumar - Civil Engineer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">ZS</div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#achievements">Achievements</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Sidebar Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-content">
+            <a href="#home" class="mobile-menu-link">Home</a>
+            <a href="#about" class="mobile-menu-link">About</a>
+            <a href="#achievements" class="mobile-menu-link">Achievements</a>
+            <a href="#experience" class="mobile-menu-link">Experience</a>
+            <a href="#projects" class="mobile-menu-link">Projects</a>
+            <a href="#skills" class="mobile-menu-link">Skills</a>
+            <a href="#contact" class="mobile-menu-link">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section with Golden Ratio & Building -->
+    <section id="home" class="hero">
+        <div class="hero-bg-building"></div>
+        
+        <!-- Golden Ratio Spiral SVG -->
+        <svg class="golden-ratio" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+            <path class="spiral-path" d="M 400 400 L 400 200 A 200 200 0 0 1 600 400 L 600 600 A 400 400 0 0 1 200 600 L 200 0 A 800 800 0 0 1 800 800" 
+                  fill="none" stroke="rgba(212, 175, 55, 0.15)" stroke-width="2"/>
+            <circle cx="400" cy="400" r="3" fill="rgba(212, 175, 55, 0.4)"/>
+            <circle cx="400" cy="200" r="3" fill="rgba(212, 175, 55, 0.4)"/>
+            <circle cx="600" cy="400" r="3" fill="rgba(212, 175, 55, 0.4)"/>
+            <circle cx="600" cy="600" r="3" fill="rgba(212, 175, 55, 0.4)"/>
+        </svg>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-label">Civil Engineer</div>
+                <h1 class="hero-title">
+                    <span class="title-line-1">Building</span>
+                    <span class="title-line-2">Tomorrow's</span>
+                    <span class="title-line-3">Infrastructure</span>
+                </h1>
+                <p class="hero-subtitle">
+                    <span class="subtitle-text">Transforming visions into structural masterpieces</span>
+                    <span class="subtitle-text">with precision, innovation, and excellence</span>
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-primary">View Projects</a>
+                    <a href="#contact" class="btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Who I Am</span>
+                <h2 class="section-title">
+                    <span class="title-word">About</span>
+                    <span class="title-word">Me</span>
+                </h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        With over <strong>12 years of experience</strong> in civil engineering, 
+                        I specialize in structural design, construction management, and sustainable infrastructure development.
+                    </p>
+                    <p>
+                        My expertise spans across residential, commercial, and industrial projects, 
+                        where I've successfully delivered high-quality solutions that meet both client expectations 
+                        and regulatory standards.
+                    </p>
+                    <p>
+                        I'm passionate about integrating innovative technologies with traditional engineering principles 
+                        to create structures that are not only functional but also environmentally responsible.
+                    </p>
+                </div>
+                
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="12">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="85">0</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label">Happy Clients</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Awards Won</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <!-- <section id="achievements" class="achievements">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Recognition</span>
+                <h2 class="section-title">
+                    <span class="title-word">Major</span>
+                    <span class="title-word">Achievements</span>
+                </h2>
+            </div>
+            
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">🏆</div>
+                    <h3>Excellence in Structural Design</h3>
+                    <p class="achievement-year">2023</p>
+                    <p>Awarded by Indian Institute of Structural Engineers for innovative bridge design</p>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">🎖️</div>
+                    <h3>Sustainable Infrastructure Award</h3>
+                    <p class="achievement-year">2022</p>
+                    <p>Recognition for implementing green building practices in commercial projects</p>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">📜</div>
+                    <h3>Professional Engineer License</h3>
+                    <p class="achievement-year">2020</p>
+                    <p>Certified Professional Engineer (PE) from Institution of Engineers India</p>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">⭐</div>
+                    <h3>Project Management Excellence</h3>
+                    <p class="achievement-year">2021</p>
+                    <p>PMI India recognition for exceptional project delivery under budget and timeline</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+    <!-- Achievements Section - UPDATED -->
+<section id="achievements" class="achievements">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Recognition</span>
+            <h2 class="section-title">
+                <span class="title-word">Major</span>
+                <span class="title-word">Achievements</span>
+            </h2>
+        </div>
+        
+        <div class="achievements-list">
+            <!-- Achievement Item 1 -->
+            <div class="achievement-item">
+                <div class="achievement-number">01</div>
+                <div class="achievement-content">
+                    <div class="achievement-icon-badge">
+                        <span class="icon-text">🏆</span>
+                    </div>
+                    <h3 class="achievement-main-title">Excellence in Structural Design</h3>
+                    <div class="achievement-meta">
+                        <span class="achievement-year">2023</span>
+                        <span class="achievement-divider">•</span>
+                        <span class="achievement-org">Indian Institute of Structural Engineers</span>
+                    </div>
+                    <p class="achievement-desc">
+                        Awarded for innovative bridge design incorporating seismic-resistant technology 
+                        and sustainable materials. The project demonstrated exceptional engineering excellence 
+                        and environmental responsibility.
+                    </p>
+                    <div class="achievement-tags">
+                        <span class="tag">Structural Design</span>
+                        <span class="tag">Innovation</span>
+                        <span class="tag">Sustainability</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Achievement Item 2 -->
+            <div class="achievement-item">
+                <div class="achievement-number">02</div>
+                <div class="achievement-content">
+                    <div class="achievement-icon-badge">
+                        <span class="icon-text">🌱</span>
+                    </div>
+                    <h3 class="achievement-main-title">Sustainable Infrastructure Award</h3>
+                    <div class="achievement-meta">
+                        <span class="achievement-year">2022</span>
+                        <span class="achievement-divider">•</span>
+                        <span class="achievement-org">Green Building Council</span>
+                    </div>
+                    <p class="achievement-desc">
+                        Recognition for implementing green building practices in commercial projects, 
+                        achieving 45% energy savings and LEED Platinum certification. Set new standards 
+                        for sustainable construction.
+                    </p>
+                    <div class="achievement-tags">
+                        <span class="tag">Green Building</span>
+                        <span class="tag">LEED Platinum</span>
+                        <span class="tag">Energy Efficiency</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Achievement Item 3 -->
+            <div class="achievement-item">
+                <div class="achievement-number">03</div>
+                <div class="achievement-content">
+                    <div class="achievement-icon-badge">
+                        <span class="icon-text">📜</span>
+                    </div>
+                    <h3 class="achievement-main-title">Professional Engineer License</h3>
+                    <div class="achievement-meta">
+                        <span class="achievement-year">2020</span>
+                        <span class="achievement-divider">•</span>
+                        <span class="achievement-org">Institution of Engineers India</span>
+                    </div>
+                    <p class="achievement-desc">
+                        Certified Professional Engineer (PE) credential earned through rigorous examination 
+                        and demonstration of technical competency. Authorized to approve and sign engineering 
+                        plans across India.
+                    </p>
+                    <div class="achievement-tags">
+                        <span class="tag">Certification</span>
+                        <span class="tag">Professional License</span>
+                        <span class="tag">Engineering</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Achievement Item 4 -->
+            <div class="achievement-item">
+                <div class="achievement-number">04</div>
+                <div class="achievement-content">
+                    <div class="achievement-icon-badge">
+                        <span class="icon-text">⭐</span>
+                    </div>
+                    <h3 class="achievement-main-title">Project Management Excellence</h3>
+                    <div class="achievement-meta">
+                        <span class="achievement-year">2021</span>
+                        <span class="achievement-divider">•</span>
+                        <span class="achievement-org">PMI India</span>
+                    </div>
+                    <p class="achievement-desc">
+                        Recognition for exceptional project delivery completed 3 months ahead of schedule 
+                        and 15% under budget. Demonstrated outstanding leadership in managing cross-functional 
+                        teams and stakeholder relationships.
+                    </p>
+                    <div class="achievement-tags">
+                        <span class="tag">Project Management</span>
+                        <span class="tag">Leadership</span>
+                        <span class="tag">On-time Delivery</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Career Path</span>
+                <h2 class="section-title">
+                    <span class="title-word">Work</span>
+                    <span class="title-word">Experience</span>
+                </h2>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2020 - Present</div>
+                        <h3>Senior Structural Engineer</h3>
+                        <h4>L&T Construction</h4>
+                        <p>Leading structural design teams for large-scale infrastructure projects. 
+                           Responsible for design validation, quality assurance, and coordination with 
+                           multidisciplinary teams. Successfully delivered 15+ major projects.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2016 - 2020</div>
+                        <h3>Project Engineer</h3>
+                        <h4>Shapoorji Pallonji Group</h4>
+                        <p>Managed site operations, coordinated with contractors, and ensured compliance 
+                           with safety regulations. Specialized in high-rise residential and commercial buildings.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2013 - 2016</div>
+                        <h3>Assistant Engineer</h3>
+                        <h4>DLF Limited</h4>
+                        <p>Assisted in structural analysis, prepared detailed drawings using AutoCAD and STAAD Pro. 
+                           Conducted site inspections and quality control checks.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2012 - 2013</div>
+                        <h3>Graduate Trainee</h3>
+                        <h4>Tata Projects Limited</h4>
+                        <p>Completed comprehensive training program covering all aspects of civil engineering. 
+                           Worked on foundation design and concrete technology projects.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section with Sticky Images -->
+    <section id="projects" class="projects">
+        <div class="projects-container">
+            <div class="section-header centered">
+                <span class="section-label">Portfolio</span>
+                <h2 class="section-title">
+                    <span class="title-word">Featured</span>
+                    <span class="title-word">Projects</span>
+                </h2>
+            </div>
+            
+            <!-- Project 1 -->
+            <div class="project-item">
+                <div class="project-image-wrapper">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=80');">
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-info">
+                        <div class="project-number">01</div>
+                        <h3 class="project-title">Metropolitan Bridge Construction</h3>
+                        <div class="project-meta">
+                            <span>Location: Mumbai, Maharashtra</span>
+                            <span>Year: 2023</span>
+                            <span>Type: Infrastructure</span>
+                        </div>
+                        <p class="project-description">
+                            A landmark infrastructure project spanning 2.5 kilometers across the Mumbai harbor. 
+                            The bridge features innovative cable-stayed design with seismic-resistant foundations, 
+                            capable of withstanding Category 5 earthquakes.
+                        </p>
+                        <p class="project-description">
+                            This project required extensive soil analysis, hydrological studies, and advanced 
+                            structural modeling using BIM technology. The bridge now serves as a critical 
+                            connection point, reducing travel time by 40% for daily commuters.
+                        </p>
+                        <div class="project-highlights">
+                            <h4>Key Highlights</h4>
+                            <ul>
+                                <li>2.5 km total span with 6 lanes</li>
+                                <li>Seismic-resistant design (Zone IV)</li>
+                                <li>Sustainable materials reducing carbon footprint by 30%</li>
+                                <li>Completed 3 months ahead of schedule</li>
+                                <li>Budget: ₹450 Crores</li>
+                            </ul>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">STAAD Pro</span>
+                            <span class="tech-tag">AutoCAD</span>
+                            <span class="tech-tag">Revit</span>
+                            <span class="tech-tag">BIM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 2 -->
+            <div class="project-item">
+                <div class="project-image-wrapper">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80');">
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-info">
+                        <div class="project-number">02</div>
+                        <h3 class="project-title">Skyline Corporate Tower</h3>
+                        <div class="project-meta">
+                            <span>Location: Pune, Maharashtra</span>
+                            <span>Year: 2022</span>
+                            <span>Type: Commercial</span>
+                        </div>
+                        <p class="project-description">
+                            A 40-story Grade-A commercial office building featuring cutting-edge structural systems 
+                            and sustainable design principles. The tower incorporates a unique diagrid structural system 
+                            that maximizes column-free floor space while maintaining structural integrity.
+                        </p>
+                        <p class="project-description">
+                            With LEED Platinum certification, this building sets new standards for energy efficiency 
+                            in commercial architecture. Features include rainwater harvesting, solar panels generating 
+                            40% of building energy needs, and advanced HVAC systems.
+                        </p>
+                        <div class="project-highlights">
+                            <h4>Key Highlights</h4>
+                            <ul>
+                                <li>40 floors with 850,000 sq ft built-up area</li>
+                                <li>LEED Platinum certified</li>
+                                <li>Diagrid structural system</li>
+                                <li>45% energy savings compared to conventional buildings</li>
+                                <li>Budget: ₹580 Crores</li>
+                            </ul>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">ETABS</span>
+                            <span class="tech-tag">Revit</span>
+                            <span class="tech-tag">Navisworks</span>
+                            <span class="tech-tag">Green Building</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 3 -->
+            <div class="project-item">
+                <div class="project-image-wrapper">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&q=80');">
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-info">
+                        <div class="project-number">03</div>
+                        <h3 class="project-title">Riverside Residential Complex</h3>
+                        <div class="project-meta">
+                            <span>Location: Bengaluru, Karnataka</span>
+                            <span>Year: 2021</span>
+                            <span>Type: Residential</span>
+                        </div>
+                        <p class="project-description">
+                            An upscale residential development comprising 12 towers with 1,200 luxury apartments. 
+                            The project showcases modern construction techniques including precast technology, 
+                            reducing construction time by 35%.
+                        </p>
+                        <p class="project-description">
+                            Strategic planning focused on maximizing natural light, ventilation, and green spaces. 
+                            The complex features extensive landscaping, clubhouse facilities, and smart home integration 
+                            across all units.
+                        </p>
+                        <div class="project-highlights">
+                            <h4>Key Highlights</h4>
+                            <ul>
+                                <li>12 towers, 1,200 apartments across 25 acres</li>
+                                <li>Precast construction technology</li>
+                                <li>60% open green spaces</li>
+                                <li>Smart home automation in all units</li>
+                                <li>Budget: ₹720 Crores</li>
+                            </ul>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">STAAD Pro</span>
+                            <span class="tech-tag">Primavera P6</span>
+                            <span class="tech-tag">AutoCAD</span>
+                            <span class="tech-tag">Precast Tech</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 4 -->
+            <div class="project-item">
+                <div class="project-image-wrapper">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1200&q=80');">
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-info">
+                        <div class="project-number">04</div>
+                        <h3 class="project-title">Industrial Warehouse Complex</h3>
+                        <div class="project-meta">
+                            <span>Location: Ahmedabad, Gujarat</span>
+                            <span>Year: 2020</span>
+                            <span>Type: Industrial</span>
+                        </div>
+                        <p class="project-description">
+                            A massive logistics and warehousing facility designed for e-commerce operations. 
+                            The structure features wide-span steel framing with minimal internal columns, 
+                            optimizing storage capacity and material flow efficiency.
+                        </p>
+                        <p class="project-description">
+                            Advanced loading dock systems, automated storage solutions, and robust fire safety 
+                            systems make this one of the most modern logistics facilities in Western India. 
+                            The project was completed with zero safety incidents.
+                        </p>
+                        <div class="project-highlights">
+                            <h4>Key Highlights</h4>
+                            <ul>
+                                <li>500,000 sq ft warehouse space</li>
+                                <li>Clear span of 40 meters without internal columns</li>
+                                <li>Advanced fire suppression systems</li>
+                                <li>Solar roof generating 2 MW power</li>
+                                <li>Budget: ₹280 Crores</li>
+                            </ul>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Steel Design</span>
+                            <span class="tech-tag">SAP2000</span>
+                            <span class="tech-tag">Tekla</span>
+                            <span class="tech-tag">Logistics Planning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Expertise</span>
+                <h2 class="section-title">
+                    <span class="title-word">Technical</span>
+                    <span class="title-word">Skills</span>
+                </h2>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Design & Analysis Software</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>AutoCAD</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>STAAD Pro</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Revit / BIM</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>ETABS</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" data-width="88"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Construction Management</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Site Supervision</span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" data-width="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Quality Control</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Project Planning (Primavera)</span>
+                                <span class="skill-percent">82%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" data-width="82"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Safety Management</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" data-width="88"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-label">Get In Touch</span>
+                <h2 class="section-title">
+                    <span class="title-word">Let's</span>
+                    <span class="title-word">Connect</span>
+                </h2>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>rajesh.kumar@civileng.com</p>
+                    <a href="mailto:rajesh.kumar@civileng.com">Send Email</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <h3>Phone</h3>
+                    <p>+91 98765 43210</p>
+                    <a href="tel:+919876543210">Call Now</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Location</h3>
+                    <p>Pune, Maharashtra, India</p>
+                    <a href="#">View on Map</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">💼</div>
+                    <h3>LinkedIn</h3>
+                    <p>Connect professionally</p>
+                    <a href="#" target="_blank">Visit Profile</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-logo">ZS</div>
+                    <p>Building tomorrow's infrastructure with precision and excellence.</p>
+                </div>
+                <div class="footer-right">
+                    <div class="social-links">
+                        <a href="#">LinkedIn</a>
+                        <a href="#">GitHub</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                    <!-- <p class="copyright">© 2025 Alid Shaikh. All rights reserved.</p> -->
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
