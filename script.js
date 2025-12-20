@@ -381,6 +381,32 @@ function navbarScroll() {
 }
 
 // ===== SMOOTH SCROLL FOR ANCHOR LINKS =====
+// function smoothScroll() {
+//     const links = document.querySelectorAll('a[href^="#"]');
+    
+//     links.forEach(link => {
+//         link.addEventListener('click', (e) => {
+//             const href = link.getAttribute('href');
+//             if (href === '#') return;
+            
+//             e.preventDefault();
+//             const target = document.querySelector(href);
+            
+//             if (target) {
+//                 gsap.to(window, {
+//                     scrollTo: {
+//                         y: target,
+//                         offsetY: 80
+//                     },
+//                     duration: 1,
+//                     ease: 'power3.inOut'
+//                 });
+//             }
+//         });
+//     });
+// }
+
+// ===== SMOOTH SCROLL FOR ANCHOR LINKS - NATIVE VERSION =====
 function smoothScroll() {
     const links = document.querySelectorAll('a[href^="#"]');
     
@@ -393,18 +419,18 @@ function smoothScroll() {
             const target = document.querySelector(href);
             
             if (target) {
-                gsap.to(window, {
-                    scrollTo: {
-                        y: target,
-                        offsetY: 80
-                    },
-                    duration: 1,
-                    ease: 'power3.inOut'
+                const navHeight = 80; // Navbar height
+                const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight;
+                
+                window.scrollTo({
+                    top: targetPosition,
+                    behavior: 'smooth'
                 });
             }
         });
     });
 }
+
 
 // ===== INITIALIZE ALL ANIMATIONS =====
 function initAnimations() {
