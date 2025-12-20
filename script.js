@@ -1,20 +1,26 @@
 // ===== GSAP INITIALIZATION =====
 gsap.registerPlugin(ScrollTrigger);
 
-// ===== MOBILE MENU - FIXED =====
+
+// Rest of your code stays the same...
+
+// ===== UTILITY: DETECT MOBILE =====
+function isMobile() {
+    return window.innerWidth <= 768;
+}
+
+// ===== MOBILE MENU =====
 const hamburger = document.querySelector('.hamburger');
 const mobileMenu = document.querySelector('.mobile-menu');
 const mobileMenuLinks = document.querySelectorAll('.mobile-menu-link');
 
 if (hamburger && mobileMenu) {
-    // Toggle mobile menu
     hamburger.addEventListener('click', () => {
         hamburger.classList.toggle('active');
         mobileMenu.classList.toggle('active');
         document.body.style.overflow = hamburger.classList.contains('active') ? 'hidden' : 'auto';
     });
     
-    // Close menu when clicking on a link
     mobileMenuLinks.forEach(link => {
         link.addEventListener('click', () => {
             hamburger.classList.remove('active');
@@ -23,7 +29,6 @@ if (hamburger && mobileMenu) {
         });
     });
     
-    // Close menu when clicking outside
     document.addEventListener('click', (e) => {
         if (mobileMenu.classList.contains('active') && 
             !mobileMenu.contains(e.target) && 
@@ -101,12 +106,16 @@ function animateSectionTitles() {
         const label = header.querySelector('.section-label');
         const titleWords = header.querySelectorAll('.title-word');
         
+        // Adjust start position based on device
+        const startPosition = isMobile() ? 'top 95%' : 'top 80%';
+        
         if (label) {
             gsap.from(label, {
                 scrollTrigger: {
                     trigger: header,
-                    start: 'top 80%',
-                    toggleActions: 'play none none none'
+                    start: startPosition,
+                    toggleActions: 'play none none none',
+                    // markers: true // Uncomment to debug
                 },
                 opacity: 0,
                 y: 30,
@@ -119,7 +128,7 @@ function animateSectionTitles() {
             gsap.from(titleWords, {
                 scrollTrigger: {
                     trigger: header,
-                    start: 'top 80%',
+                    start: startPosition,
                     toggleActions: 'play none none none'
                 },
                 opacity: 0,
@@ -135,13 +144,14 @@ function animateSectionTitles() {
 // ===== STAT COUNTER ANIMATION =====
 function animateStats() {
     const stats = document.querySelectorAll('.stat-number');
+    const startPosition = isMobile() ? 'top 95%' : 'top 80%';
     
     stats.forEach(stat => {
         const target = parseInt(stat.getAttribute('data-target'));
         
         ScrollTrigger.create({
             trigger: stat,
-            start: 'top 80%',
+            start: startPosition,
             onEnter: () => {
                 gsap.to(stat, {
                     innerText: target,
@@ -158,29 +168,12 @@ function animateStats() {
     });
 }
 
-// ===== ACHIEVEMENT CARDS ANIMATION - FIXED =====
-// function animateAchievements() {
-//     const achievementsGrid = document.querySelector('.achievements-grid');
-//     const cards = document.querySelectorAll('.achievement-card');
-    
-//     if (achievementsGrid && cards.length > 0) {
-//         gsap.from(cards, {
-//             scrollTrigger: {
-//                 trigger: achievementsGrid,
-//                 start: 'top 80%',
-//                 toggleActions: 'play none none none'
-//             },
-//             opacity: 1,
-//             y: 80,
-//             stagger: 0.15,
-//             duration: 0.8,
-//             ease: 'power3.out'
-//         });
-//     }
-// }
-// ===== ACHIEVEMENT ANIMATION - UPDATED =====
+// ===== ACHIEVEMENT ANIMATION - FIXED FOR MOBILE =====
 function animateAchievements() {
     const achievementItems = document.querySelectorAll('.achievement-item');
+    
+    // More conservative start position for mobile
+    const startPosition = isMobile() ? 'top 90%' : 'top 85%';
     
     if (achievementItems.length > 0) {
         achievementItems.forEach((item, index) => {
@@ -195,8 +188,9 @@ function animateAchievements() {
             gsap.from(item, {
                 scrollTrigger: {
                     trigger: item,
-                    start: 'top 85%',
-                    toggleActions: 'play none none none'
+                    start: startPosition,
+                    toggleActions: 'play none none none',
+                    // markers: true // Uncomment to debug
                 },
                 opacity: 0,
                 x: -50,
@@ -210,10 +204,10 @@ function animateAchievements() {
             gsap.from(elements, {
                 scrollTrigger: {
                     trigger: item,
-                    start: 'top 85%',
+                    start: startPosition,
                     toggleActions: 'play none none none'
                 },
-                opacity: 20,
+                opacity: 0,
                 y: 30,
                 stagger: 0.1,
                 duration: 0.6,
@@ -222,26 +216,29 @@ function animateAchievements() {
             });
             
             // Animate the left border on scroll
-            ScrollTrigger.create({
-                trigger: item,
-                start: 'top 80%',
-                onEnter: () => {
-                    gsap.to(item, {
-                        '--border-height': '100%',
-                        duration: 0.8,
-                        ease: 'power2.out'
-                    });
+            gsap.fromTo(item, 
+                {
+                    '--border-height': '0%'
                 },
-                once: true
-            });
+                {
+                    scrollTrigger: {
+                        trigger: item,
+                        start: startPosition,
+                        toggleActions: 'play none none none'
+                    },
+                    '--border-height': '100%',
+                    duration: 0.8,
+                    ease: 'power2.out'
+                }
+            );
         });
     }
 }
 
-
 // ===== TIMELINE ANIMATION =====
 function animateTimeline() {
     const timelineItems = document.querySelectorAll('.timeline-item');
+    const startPosition = isMobile() ? 'top 92%' : 'top 80%';
     
     timelineItems.forEach(item => {
         const isLeft = item.classList.contains('left');
@@ -249,7 +246,7 @@ function animateTimeline() {
         gsap.from(item, {
             scrollTrigger: {
                 trigger: item,
-                start: 'top 80%',
+                start: startPosition,
                 toggleActions: 'play none none none'
             },
             opacity: 0,
@@ -260,9 +257,10 @@ function animateTimeline() {
     });
 }
 
-// ===== PROJECTS STICKY SCROLL - FIXED =====
+// ===== PROJECTS STICKY SCROLL =====
 function animateProjects() {
     const projectItems = document.querySelectorAll('.project-item');
+    const startPosition = isMobile() ? 'top 95%' : 'top 80%';
     
     projectItems.forEach((item, index) => {
         const image = item.querySelector('.project-image');
@@ -272,7 +270,7 @@ function animateProjects() {
         gsap.from(item, {
             scrollTrigger: {
                 trigger: item,
-                start: 'top 80%',
+                start: startPosition,
                 toggleActions: 'play none none none'
             },
             opacity: 0,
@@ -306,7 +304,7 @@ function animateProjects() {
                 gsap.from(elementsToAnimate, {
                     scrollTrigger: {
                         trigger: content,
-                        start: 'top 80%',
+                        start: startPosition,
                         toggleActions: 'play none none none'
                     },
                     opacity: 0,
@@ -323,6 +321,7 @@ function animateProjects() {
 // ===== SKILLS ANIMATION =====
 function animateSkills() {
     const skillBars = document.querySelectorAll('.skill-bar');
+    const startPosition = isMobile() ? 'top 92%' : 'top 85%';
     
     skillBars.forEach(bar => {
         const fill = bar.querySelector('.skill-fill');
@@ -330,7 +329,7 @@ function animateSkills() {
         
         ScrollTrigger.create({
             trigger: bar,
-            start: 'top 85%',
+            start: startPosition,
             onEnter: () => {
                 gsap.to(fill, {
                     width: width + '%',
@@ -343,16 +342,17 @@ function animateSkills() {
     });
 }
 
-// ===== CONTACT CARDS ANIMATION - FIXED =====
+// ===== CONTACT CARDS ANIMATION =====
 function animateContact() {
     const contactGrid = document.querySelector('.contact-grid');
     const contactCards = document.querySelectorAll('.contact-card');
+    const startPosition = isMobile() ? 'top 92%' : 'top 80%';
     
     if (contactGrid && contactCards.length > 0) {
         gsap.from(contactCards, {
             scrollTrigger: {
                 trigger: contactGrid,
-                start: 'top 80%',
+                start: startPosition,
                 toggleActions: 'play none none none'
             },
             opacity: 1,
@@ -381,6 +381,31 @@ function navbarScroll() {
 }
 
 // ===== SMOOTH SCROLL FOR ANCHOR LINKS =====
+// function smoothScroll() {
+//     const links = document.querySelectorAll('a[href^="#"]');
+    
+//     links.forEach(link => {
+//         link.addEventListener('click', (e) => {
+//             const href = link.getAttribute('href');
+//             if (href === '#') return;
+            
+//             e.preventDefault();
+//             const target = document.querySelector(href);
+            
+//             if (target) {
+//                 gsap.to(window, {
+//                     scrollTo: {
+//                         y: target,
+//                         offsetY: 80
+//                     },
+//                     duration: 1,
+//                     ease: 'power3.inOut'
+//                 });
+//             }
+//         });
+//     });
+// }
+// ===== SMOOTH SCROLL FOR ANCHOR LINKS - NATIVE VERSION =====
 function smoothScroll() {
     const links = document.querySelectorAll('a[href^="#"]');
     
@@ -393,21 +418,24 @@ function smoothScroll() {
             const target = document.querySelector(href);
             
             if (target) {
-                gsap.to(window, {
-                    scrollTo: {
-                        y: target,
-                        offsetY: 80
-                    },
-                    duration: 1,
-                    ease: 'power3.inOut'
+                const navHeight = 80; // Navbar height
+                const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight;
+                
+                window.scrollTo({
+                    top: targetPosition,
+                    behavior: 'smooth'
                 });
             }
         });
     });
 }
 
+
 // ===== INITIALIZE ALL ANIMATIONS =====
 function initAnimations() {
+    // Kill all existing ScrollTriggers to prevent duplicates on resize
+    ScrollTrigger.getAll().forEach(trigger => trigger.kill());
+    
     heroAnimations();
     animateSectionTitles();
     animateStats();
@@ -425,11 +453,11 @@ window.addEventListener('load', () => {
     initAnimations();
 });
 
-// ===== RELOAD ON RESIZE (for responsive changes) =====
+// ===== RELOAD ON RESIZE =====
 let resizeTimer;
 window.addEventListener('resize', () => {
     clearTimeout(resizeTimer);
     resizeTimer = setTimeout(() => {
-        ScrollTrigger.refresh();
+        initAnimations(); // Reinitialize with new device-specific settings
     }, 250);
 });
